@@ -1,0 +1,19 @@
+{
+  "name": "interview-prep-stack",
+  "title": "Interview Prep Stack",
+  "description": "Six skills that cover the full interview loop: pattern-based DSA drilling, system design trade-offs, triaging collected questions, behavioral STAR answers, live coding communication, and post-interview debriefs.",
+  "author": "jyotirawattech",
+  "license": "MIT",
+  "companion": {
+    "name": "Prep Arcade",
+    "url": "https://prep-arcade-beta.vercel.app/"
+  },
+  "skills": [
+    "recent-interview-question-triage",
+    "dsa-pattern-driller",
+    "system-design-tradeoff-coach",
+    "live-coding-communication-coach",
+    "behavioral-star-de-fluffer",
+    "post-interview-debrief-analyzer"
+  ]
+}

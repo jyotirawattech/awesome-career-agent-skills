@@ -1,0 +1,19 @@
+{
+  "name": "career-transition-stack",
+  "title": "Career Transition Stack",
+  "description": "Six skills for changing roles or moving countries: truthful resume tailoring, ATS gap diagnosis, visa sponsorship screening, relocation net-pay comparison, layoff-risk signal review, and human referral outreach.",
+  "author": "jyotirawattech",
+  "license": "MIT",
+  "companion": {
+    "name": "Apexed Pro",
+    "url": "https://apexed.pro"
+  },
+  "skills": [
+    "layoff-risk-signal-audit",
+    "visa-sponsored-role-screener",
+    "international-relocation-net-pay-calc",
+    "ats-gap-diagnoser",
+    "truthful-resume-tailor",
+    "referral-outreach-humanizer"
+  ]
+}

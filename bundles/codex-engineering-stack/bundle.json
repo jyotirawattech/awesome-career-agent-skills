@@ -1,0 +1,18 @@
+{
+  "name": "codex-engineering-stack",
+  "title": "Codex Engineering Stack",
+  "description": "Five skills for shipping production changes with coding agents: zero-laziness specs, blast-radius PR review, Supabase RLS policy gating, evidence-based live deploy QA, and embedded Linux root-cause debugging.",
+  "author": "jyotirawattech",
+  "license": "MIT",
+  "companion": {
+    "name": "Apexed Pro",
+    "url": "https://apexed.pro"
+  },
+  "skills": [
+    "codex-zero-laziness-spec",
+    "pr-blast-radius-reviewer",
+    "supabase-rls-policy-gate",
+    "live-deploy-qa-checklist",
+    "embedded-linux-root-cause-debugger"
+  ]
+}
