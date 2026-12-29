@@ -110,7 +110,7 @@ catalog.csv, skills.json   自动生成的目录
 docs/                      GitHub Pages 网页目录
 scripts/validate.py        校验前置元数据、章节、敏感信息、套装引用和目录同步
 scripts/build-stats.py     重新生成目录文件和 README 统计区块
-.github/workflows/         校验与 Pages 部署
+workflows-templates/       未启用的 GitHub Actions 模板（Pages 直接从 main 的 /docs 发布）
 ```
 
 本地校验：

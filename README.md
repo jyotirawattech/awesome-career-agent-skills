@@ -5,7 +5,6 @@
 [English](README.md) · [简体中文](README.zh-CN.md) · [Catalog](https://jyotirawattech.github.io/awesome-career-agent-skills/) · [Featured](TRENDING.md)
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![Validate](https://github.com/jyotirawattech/awesome-career-agent-skills/actions/workflows/validate.yml/badge.svg)](https://github.com/jyotirawattech/awesome-career-agent-skills/actions/workflows/validate.yml)
 
 Most skill collections optimize for count. This one optimizes for whether a skill changes the agent's behavior. Every skill here is an original workflow with:
 
@@ -123,7 +122,7 @@ catalog.csv, skills.json   generated catalog
 docs/                      GitHub Pages catalog (index.html, skills.json, catalog.csv)
 scripts/validate.py        frontmatter, sections, secrets/PII, bundles, catalog sync
 scripts/build-stats.py     regenerates catalog files and README stats
-.github/workflows/         validation and Pages deployment
+workflows-templates/       inactive GitHub Actions templates (Pages publishes directly from main /docs)
 ```
 
 Validate locally:
