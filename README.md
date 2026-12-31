@@ -81,12 +81,12 @@ The skills are instructions, not code. Review any skill before giving an agent a
 ## Skills and bundles
 
 <!-- STATS:START -->
-**20 skills** · **3 bundles** · **4 categories** · MIT licensed
+**21 skills** · **3 bundles** · **4 categories** · MIT licensed
 
 | Category | Skills |
 |---|---|
 | Interview Prep & Prep Arcade (6) | [`behavioral-star-de-fluffer`](skills/behavioral-star-de-fluffer/SKILL.md), [`dsa-pattern-driller`](skills/dsa-pattern-driller/SKILL.md), [`live-coding-communication-coach`](skills/live-coding-communication-coach/SKILL.md), [`post-interview-debrief-analyzer`](skills/post-interview-debrief-analyzer/SKILL.md), [`recent-interview-question-triage`](skills/recent-interview-question-triage/SKILL.md), [`system-design-tradeoff-coach`](skills/system-design-tradeoff-coach/SKILL.md) |
-| Career & Resume Intelligence (Apexed) (6) | [`ats-gap-diagnoser`](skills/ats-gap-diagnoser/SKILL.md), [`international-relocation-net-pay-calc`](skills/international-relocation-net-pay-calc/SKILL.md), [`layoff-risk-signal-audit`](skills/layoff-risk-signal-audit/SKILL.md), [`referral-outreach-humanizer`](skills/referral-outreach-humanizer/SKILL.md), [`truthful-resume-tailor`](skills/truthful-resume-tailor/SKILL.md), [`visa-sponsored-role-screener`](skills/visa-sponsored-role-screener/SKILL.md) |
+| Career & Resume Intelligence (Apexed) (7) | [`ats-gap-diagnoser`](skills/ats-gap-diagnoser/SKILL.md), [`international-relocation-net-pay-calc`](skills/international-relocation-net-pay-calc/SKILL.md), [`job-posting-deduplicator`](skills/job-posting-deduplicator/SKILL.md), [`layoff-risk-signal-audit`](skills/layoff-risk-signal-audit/SKILL.md), [`referral-outreach-humanizer`](skills/referral-outreach-humanizer/SKILL.md), [`truthful-resume-tailor`](skills/truthful-resume-tailor/SKILL.md), [`visa-sponsored-role-screener`](skills/visa-sponsored-role-screener/SKILL.md) |
 | Codex & Production Engineering (5) | [`codex-zero-laziness-spec`](skills/codex-zero-laziness-spec/SKILL.md), [`embedded-linux-root-cause-debugger`](skills/embedded-linux-root-cause-debugger/SKILL.md), [`live-deploy-qa-checklist`](skills/live-deploy-qa-checklist/SKILL.md), [`pr-blast-radius-reviewer`](skills/pr-blast-radius-reviewer/SKILL.md), [`supabase-rls-policy-gate`](skills/supabase-rls-policy-gate/SKILL.md) |
 | Builder Growth & Distribution (3) | [`aeo-geo-citation-auditor`](skills/aeo-geo-citation-auditor/SKILL.md), [`anti-slop-product-ui-audit`](skills/anti-slop-product-ui-audit/SKILL.md), [`multi-platform-launch-hooks`](skills/multi-platform-launch-hooks/SKILL.md) |
 
